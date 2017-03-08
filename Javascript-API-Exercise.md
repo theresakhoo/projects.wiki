@@ -1,4 +1,4 @@
-##Javascript API Test
+##Javascript API Test Exercise
 
 Using Javascript, create a test that would call the following API's and assert the field "l" 
 
