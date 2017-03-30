@@ -1,6 +1,6 @@
 
 
-Using Javascript, create a server based script that would 
+Using Node, create a server based script that would 
 
 1. call the following API's and assert the field "l" 
 
