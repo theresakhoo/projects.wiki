@@ -1,4 +1,4 @@
-##Javascript API Test Exercise
+## Javascript API Test Exercise
 
 Using Javascript, create a script that would 
 
